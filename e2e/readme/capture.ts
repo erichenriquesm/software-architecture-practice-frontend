@@ -44,7 +44,7 @@ const orderTab = mobile.getByRole('tab', { name: 'Ordem', exact: true });
 if (await orderTab.count()) {
   await orderTab.click();
   await settle(mobile, 800);
-  await mobile.screenshot({ path: `${out}/celular-boleta.png` });
+  await mobile.screenshot({ path: `${out}/celular-ordem.png` });
 }
 await phone.close();
 
