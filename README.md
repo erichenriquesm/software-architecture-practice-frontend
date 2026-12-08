@@ -1,6 +1,6 @@
 # software-architecture-practice-frontend
 
-Cliente web da plataforma de trading: Vue 3 + TypeScript, Pinia, composables, Vue Query e o design system Lastro. A spec é o [capítulo 09 do sdd](https://github.com/erichenriquesm/software-architecture-practice/blob/main/sdd/09-frontend.md).
+Cliente web da plataforma de trading: Vue 3 + TypeScript, Pinia, composables, Vue Query e o design system Lastro. A spec é o [capítulo 09 do sdd](https://github.com/erichenriquesm/software-architecture-practice/blob/main/docs/sdd/09-frontend.md).
 
 ## Como rodar
 
